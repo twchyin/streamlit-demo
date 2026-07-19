@@ -1,0 +1,21 @@
+2026-07-19 08:30:24.913 | INFO     | __main__:run_pipeline:27 - Repository root resolved to: c:\Users\asus\Documents\ntu-mara-db-prog
+2026-07-19 08:30:24.913 | INFO     | stage_1_load_data:load_data:18 - Loading datasets from SQLite database...
+2026-07-19 08:30:24.914 | INFO     | stage_1_load_data:load_data:27 - Querying 'application_train' table...
+2026-07-19 08:30:24.914 | ERROR    | stage_1_load_data:load_data:52 - Unexpected error loading datasets: Execution failed on sql '
+        SELECT 
+            SK_ID_CURR, TARGET, NAME_CONTRACT_TYPE,CODE_GENDER, FLAG_OWN_CAR,
+            FLAG_OWN_REALTY, CNT_CHILDREN, AMT_INCOME_TOTAL, AMT_CREDIT, AMT_ANNUITY,
+            AMT_GOODS_PRICE, NAME_INCOME_TYPE, NAME_EDUCATION_TYPE, NAME_FAMILY_STATUS,
+            NAME_HOUSING_TYPE, DAYS_BIRTH, DAYS_EMPLOYED, DAYS_REGISTRATION, DAYS_ID_PUBLISH,
+            OWN_CAR_AGE, OCCUPATION_TYPE, CNT_FAM_MEMBERS, date_application 
+        FROM application_train
+        ': no such table: application_train
+2026-07-19 08:30:24.915 | ERROR    | __main__:run_pipeline:78 - Pipeline execution failed: Execution failed on sql '
+        SELECT 
+            SK_ID_CURR, TARGET, NAME_CONTRACT_TYPE,CODE_GENDER, FLAG_OWN_CAR,
+            FLAG_OWN_REALTY, CNT_CHILDREN, AMT_INCOME_TOTAL, AMT_CREDIT, AMT_ANNUITY,
+            AMT_GOODS_PRICE, NAME_INCOME_TYPE, NAME_EDUCATION_TYPE, NAME_FAMILY_STATUS,
+            NAME_HOUSING_TYPE, DAYS_BIRTH, DAYS_EMPLOYED, DAYS_REGISTRATION, DAYS_ID_PUBLISH,
+            OWN_CAR_AGE, OCCUPATION_TYPE, CNT_FAM_MEMBERS, date_application 
+        FROM application_train
+        ': no such table: application_train
