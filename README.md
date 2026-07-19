@@ -13,8 +13,7 @@ Students can use this repo to clone a starter Streamlit application, open it in 
 3. In the terminal, clone the repo into that folder and change into it:
 
 ```powershell
-git clone <https://github.com/twchyin/streamlit-demo.git> .
-cd .
+git clone https://github.com/twchyin/streamlit-demo.git .
 ```
 
 4. Sync the environment with `uv`:
